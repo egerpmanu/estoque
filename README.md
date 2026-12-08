@@ -1,15 +1,21 @@
-
 # Almoxarifado
 
-**Aluna:** manuela eger pereira  
-**Turma:** desenvolvimento de sistemas
+**Aluna:** Manuela Eger Pereira  
+**Turma:** Desenvolvimento de Sistemas
 
 Projeto de controle de estoque de produtos de um almoxarifado, desenvolvido em Python.
 
-## Como executar
+## Organização das pastas
 
-Abra o terminal na pasta do projeto e execute:
+- **api/**: arquivos relacionados à API.
+- **produtos/**: cadastro e gerenciamento de produtos.
+- **usuarios/**: usuários, cargos e permissões.
+- **solicitacoes/**: gerenciamento de solicitações.
+- **testes/**: arquivos utilizados para testar o sistema.
 
-python teste_almoxarifado.py
+## Como executar os testes
 
+Na pasta principal do projeto, execute:
+
+python -m testes.teste_usuario
 
